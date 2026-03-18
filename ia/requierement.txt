@@ -1,0 +1,7 @@
+fastapi
+uvicorn 
+sentence-transformers 
+ollama 
+numpy 
+pymongo
+pydantic

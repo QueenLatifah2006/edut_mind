@@ -1,0 +1,6 @@
+express 
+mongoose 
+cors 
+dotenv
+axios 
+multer

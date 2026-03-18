@@ -1,0 +1,10 @@
+axios
+react-router-dom 
+recharts 
+lucide-react 
+bootstrap 
+sass
+postcss
+tailwindcss
+react-bootstrap
+autoprefixer
